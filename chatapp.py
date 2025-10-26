@@ -173,7 +173,7 @@ def main():
                         st.success("✅ Processing Complete! You can now ask questions.")
 
         st.write("---")
-        st.caption("AI App created by @Pushpanth Gudla")
+        st.caption("DocuChat AI App by @Pushpanth Gudla")
 
     # ---------- Footer ----------
     st.markdown("""
